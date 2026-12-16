@@ -1,0 +1,58 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>McDonald’s • The 1996 Express</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <canvas
+      id="world"
+      aria-label="First-person McDonald’s walkthrough"
+      tabindex="0"
+    ></canvas>
+    <header>
+      <div class="badge">
+        <strong>1996</strong><span>McDonald’s Express</span>
+      </div>
+      <button id="help" aria-label="Controls and information">?</button>
+    </header>
+    <div id="notice" role="status">Opening the restaurant…</div>
+    <aside id="panel" hidden aria-label="Interaction panel">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+    </aside>
+    <div id="stick"><i></i></div>
+    <footer>
+      <div id="hint">W A S D &nbsp; to walk &nbsp; · &nbsp; Drag to look</div>
+      <nav>
+        <button id="train">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 16h16l-2-4V8h-4v4h-3V5H4zM3 5h9M6 8h2M3 21h18" />
+            <circle cx="7" cy="18" r="2" />
+            <circle cx="16" cy="18" r="2" /></svg
+          >Train
+        </button>
+        <button id="order">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M3 10c0-8 18-8 18 0zM3 14h18M3 17h18q0 4-4 4H7q-4 0-4-4Z"
+            /></svg
+          ><span>Order food</span>
+        </button>
+        <button id="views">
+          <svg viewBox="0 0 24 24">
+            <path d="M2 12Q12-3 22 12Q12 27 2 12Z" />
+            <circle cx="12" cy="12" r="3" /></svg
+          >Views
+        </button>
+      </nav>
+    </footer>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

@@ -4,6 +4,8 @@
 
 A fictional 1990s McDonald’s with a suspended model railway. Step through the front doors, watch the families in the booths, or order a meal and follow the action behind the counter.
 
+![The overhead train passing above the counter](dining-room.jpg)
+
 ## Getting around
 
 - Walk with **W A S D** or the touch joystick. Drag to look around, or use the arrow keys.
@@ -21,6 +23,8 @@ python -m http.server 8000
 ```
 
 Visit http://localhost:8000/ in the browser. The project uses native JavaScript modules and needs no build step. All runtime dependencies are local.
+
+To run the railway tests, use Node.js 22.12 or later and run `node --test railway.test.mjs`.
 
 ## Source
 
